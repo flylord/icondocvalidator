@@ -1,0 +1,252 @@
+[
+  {
+    "name": "Q1 Financial Summary",
+    "content": "The quarterly financial report indicates a steady growth of 12% across all divisions. Revenue targets were met in three out of four regions, with the eastern division slightly underperforming due to supply chain delays. Overall margins improved by 2.3 percentage points compared to the previous quarter.",
+    "metadata": {"author": "Jane Mitchell", "version": "1.0", "department": "Finance", "classification": "internal"}
+  },
+  {
+    "name": "Server Migration Plan",
+    "content": "We will migrate all production servers from on-premise to cloud infrastructure during the maintenance window on Saturday. The rollback plan involves restoring from the latest snapshot taken at 02:00 UTC.",
+    "metadata": {"author": "Tom Kowalski", "version": "2.1", "department": "IT"}
+  },
+  {
+    "name": "Empty Report",
+    "content": "",
+    "metadata": {}
+  },
+  {
+    "name": "Product Launch Brief",
+    "content": "Launch date confirmed for September 15. Marketing collateral is ready. Sales team has been briefed. Distribution channels are aligned. Press release goes out on September 10.",
+    "metadata": {"author": "Sarah Chen", "version": "1.0", "department": "Marketing", "priority": "high"}
+  },
+  {
+    "name": "Spam Newsletter Draft",
+    "content": "Buy now and get a free spam filter! This is not spam, we promise. Our test product is the best on the market. Act now before this confidential offer expires!",
+    "metadata": {"author": "Unknown"}
+  },
+  {
+    "name": "Architecture Decision Record 007",
+    "content": "We decided to adopt the repository pattern for all database access. This provides a clean abstraction layer between business logic and persistence. Each entity gets its own repository class implementing a shared interface. The decision was unanimous among the senior engineers.",
+    "metadata": {"author": "Dev Team", "version": "1.0", "department": "Engineering", "status": "approved"}
+  },
+  {
+    "name": "One Word Doc",
+    "content": "Hello",
+    "metadata": {"author": "Bot"}
+  },
+  {
+    "name": "Clinical Trial Protocol v3",
+    "content": "This protocol outlines the Phase III randomized controlled trial for compound XR-7742. The study will enroll 500 participants across 12 sites. Primary endpoint is reduction in symptom severity at week 24. Secondary endpoints include quality of life measures and biomarker levels. Adverse events will be monitored continuously by an independent data safety monitoring board.",
+    "metadata": {"author": "Dr. Elena Vasquez", "version": "3.0", "department": "Clinical", "trial_id": "XR7742-P3", "classification": "confidential"}
+  },
+  {
+    "name": "Meeting Notes - Sprint Retro",
+    "content": "What went well: deployments were smooth, code reviews were fast. What to improve: test coverage on the new module is low. Action items: add integration tests by next sprint, schedule a knowledge sharing session on Friday.",
+    "metadata": {"author": "Scrum Master", "department": "Engineering"}
+  },
+  {
+    "name": "Vendor Evaluation Matrix",
+    "content": "Three vendors were evaluated: AlphaCorp scored 87/100, BetaSoft scored 72/100, GammaTech scored 91/100. GammaTech is recommended based on superior API documentation, competitive pricing, and proven uptime SLA of 99.95%.",
+    "metadata": {"author": "Procurement Team", "version": "1.2", "department": "Procurement"}
+  },
+  {
+    "name": "Massive Payload Document",
+    "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Etiam tempor. Ut ullamcorper, ligula ut dictum pharetra, nisi nunc fringilla magna, in commodo elit erat nec turpis. Ut pharetra augue nec augue. Nam elit agna, endrerit sit amet, tincidunt ac, viverra sed, nulla. Donec porta diam eu massa. Quisque diam lorem, interdum vitae, dapibus ac, scelerisque vitae, pede.",
+    "metadata": {"author": "Generator", "version": "1.0"}
+  },
+  {
+    "name": "HR Policy Update",
+    "content": "Effective January 1, the remote work policy is updated. Employees may work remotely up to three days per week. Manager approval is required for fully remote arrangements. All remote workers must be available during core hours 10:00-15:00 local time.",
+    "metadata": {"author": "HR Department", "version": "4.0", "department": "Human Resources", "effective_date": "2026-01-01"}
+  },
+  {
+    "name": "No Metadata Document",
+    "content": "This document has content but absolutely no metadata fields attached to it. It should fail any required metadata validation rules that are configured.",
+    "metadata": {}
+  },
+  {
+    "name": "API Changelog v2.5",
+    "content": "Breaking changes: removed deprecated /v1/users endpoint. New features: added pagination to /v2/documents, added rate limiting headers. Bug fixes: resolved 500 error on empty POST body, fixed timezone offset in timestamps.",
+    "metadata": {"author": "API Team", "version": "2.5", "department": "Engineering", "type": "changelog"}
+  },
+  {
+    "name": "Confidential Merger Details",
+    "content": "This confidential document outlines the proposed merger between our company and TargetCorp. The deal is valued at approximately 2.3 billion. This information is strictly confidential and must not be shared outside the executive team.",
+    "metadata": {"author": "CEO Office", "version": "1.0", "classification": "top-secret"}
+  },
+  {
+    "name": "Bug Report #4521",
+    "content": "Steps to reproduce: 1. Log in as tenant. 2. Navigate to rules page. 3. Save empty config. Expected: validation error. Actual: 500 server error. Stack trace attached.",
+    "metadata": {"author": "QA Team", "version": "1.0", "department": "QA", "severity": "critical", "status": "open"}
+  },
+  {
+    "name": "Two Words",
+    "content": "Hello world",
+    "metadata": {"author": "Tester"}
+  },
+  {
+    "name": "Data Processing Agreement",
+    "content": "This agreement governs the processing of personal data by the Processor on behalf of the Controller. The Processor shall implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk. Data subjects have the right to access, rectify, and erase their personal data. The Processor shall notify the Controller without undue delay after becoming aware of a personal data breach.",
+    "metadata": {"author": "Legal Team", "version": "2.0", "department": "Legal", "gdpr_compliant": "yes"}
+  },
+  {
+    "name": "Inventory Check - Warehouse B",
+    "content": "Pallet count: 342. Damaged items: 7. Missing items: 0. Temperature log within range. Humidity at 45%. Next scheduled check: Friday 14:00.",
+    "metadata": {"department": "Logistics"}
+  },
+  {
+    "name": "Research Abstract",
+    "content": "We present a novel approach to multi-tenant document validation using pluggable rule engines. Our system achieves 99.7% accuracy on benchmark datasets while maintaining sub-millisecond validation latency. The architecture supports horizontal scaling through stateless rule evaluation. Results demonstrate significant improvements over existing monolithic validation frameworks.",
+    "metadata": {"author": "Research Division", "version": "1.0", "department": "R&D", "keywords": "validation, multi-tenant, performance"}
+  },
+  {
+    "name": "Spam Test Payload",
+    "content": "This is a test message containing spam words. Buy cheap products now! Free test samples available. Click here for spam offers. This test should definitely fail prohibited word checks.",
+    "metadata": {"author": "Security Scanner", "version": "1.0", "department": "Security", "purpose": "test"}
+  },
+  {
+    "name": "Release Notes 5.0",
+    "content": "Major release with new validation engine. Added support for custom rule plugins. Improved performance by 40%. Fixed memory leak in document parser. Updated dependencies to latest stable versions. Deprecated legacy API endpoints scheduled for removal in v6.0.",
+    "metadata": {"author": "Release Manager", "version": "5.0", "department": "Engineering"}
+  },
+  {
+    "name": "Customer Feedback Summary",
+    "content": "Overall satisfaction: 4.2/5. Top complaints: slow document processing, confusing rule configuration UI. Top praise: reliable validation results, good API documentation. Recommendation: simplify the rule setup wizard.",
+    "metadata": {"author": "Customer Success", "version": "1.0", "department": "Support", "quarter": "Q1-2026"}
+  },
+  {
+    "name": "Whitespace Only",
+    "content": "   \n\t  \n   ",
+    "metadata": {"author": "Edge Case Tester"}
+  },
+  {
+    "name": "Onboarding Checklist",
+    "content": "Day 1: Setup laptop and accounts. Day 2: Meet the team. Day 3: Read architecture docs. Day 4: First code review. Day 5: Submit first PR. Week 2: Shadow senior developer. Week 3: Own first small feature.",
+    "metadata": {"author": "HR", "version": "3.1", "department": "Human Resources"}
+  },
+  {
+    "name": "Incident Report IR-2026-003",
+    "content": "At 03:42 UTC the primary database became unresponsive. Root cause: disk space exhaustion due to unrotated logs. Impact: 23 minutes of downtime affecting all tenants. Resolution: emergency log rotation and disk cleanup. Prevention: automated log rotation cron job added, disk space monitoring alert threshold lowered to 80%.",
+    "metadata": {"author": "SRE Team", "version": "1.0", "department": "Operations", "severity": "P1", "status": "resolved"}
+  },
+  {
+    "name": "Unicode Content Test",
+    "content": "Cześć! To jest dokument testowy z polskimi znakami: ąćęłńóśźż. Also includes: émojis 🎉🚀, Chinese 你好世界, Arabic مرحبا, and Japanese こんにちは.",
+    "metadata": {"author": "i18n Team", "version": "1.0", "encoding": "UTF-8"}
+  },
+  {
+    "name": "Compliance Audit Report",
+    "content": "Annual compliance audit completed. 47 controls tested. 45 passed. 2 findings: insufficient access logging on admin panel, missing encryption at rest for backup storage. Remediation deadline: 30 days. Overall risk rating: LOW.",
+    "metadata": {"author": "Compliance Officer", "version": "1.0", "department": "Compliance", "audit_year": "2025"}
+  },
+  {
+    "name": "Training Material - Docker Basics",
+    "content": "Docker containers package applications with their dependencies. Key commands: docker build, docker run, docker compose up. Volumes persist data. Networks connect containers. Best practice: use multi-stage builds to reduce image size.",
+    "metadata": {"author": "DevOps Team", "version": "2.0", "department": "Engineering", "level": "beginner"}
+  },
+  {
+    "name": "Extremely Short",
+    "content": "No.",
+    "metadata": {"author": "Minimalist"}
+  },
+  {
+    "name": "Patent Application Draft",
+    "content": "A system and method for multi-tenant document validation comprising a pluggable rule engine, a tenant-scoped configuration store, and a composable result aggregation mechanism. The system receives a document, resolves applicable validation rules based on tenant identity, executes all rules without short-circuit evaluation, and returns a unified validation result containing a boolean validity flag and an ordered collection of error messages from all failing rules.",
+    "metadata": {"author": "IP Counsel", "version": "0.1", "department": "Legal", "status": "draft", "filing_date": "2026-05-01"}
+  },
+  {
+    "name": "Cafeteria Menu - Week 12",
+    "content": "Monday: Grilled chicken with rice. Tuesday: Pasta carbonara. Wednesday: Fish and chips. Thursday: Vegetable curry. Friday: Pizza day.",
+    "metadata": {"department": "Facilities"}
+  },
+  {
+    "name": "Security Scan Results",
+    "content": "Scan completed at 2026-04-28 22:00 UTC. Vulnerabilities found: 0 critical, 2 high, 5 medium, 12 low. High findings: outdated TLS configuration on load balancer, missing Content-Security-Policy header. Remediation in progress.",
+    "metadata": {"author": "Security Team", "version": "1.0", "department": "Security", "scan_tool": "Nessus"}
+  },
+  {
+    "name": "Special Characters Stress Test",
+    "content": "Testing: <script>alert('xss')</script> & \"quotes\" 'apostrophes' <b>bold</b> SELECT * FROM tenants; DROP TABLE documents;-- /etc/passwd ../../config.php null \u0000 byte",
+    "metadata": {"author": "Pen Tester", "version": "1.0", "department": "Security", "type": "malicious-input-test"}
+  },
+  {
+    "name": "Board Meeting Minutes",
+    "content": "The board convened at 09:00. Agenda items: Q1 results review, strategic partnership proposal, budget reallocation for R&D. Decision: approved 15% budget increase for R&D division. Next meeting scheduled for June 15.",
+    "metadata": {"author": "Board Secretary", "version": "1.0", "department": "Executive", "classification": "restricted"}
+  },
+  {
+    "name": "Deployment Runbook",
+    "content": "Pre-deployment: run full test suite, verify staging environment, notify stakeholders. Deployment: merge to main, trigger CI/CD pipeline, monitor logs. Post-deployment: smoke test critical paths, check error rates, update status page. Rollback: revert merge commit, redeploy previous tag.",
+    "metadata": {"author": "Platform Team", "version": "3.2", "department": "Engineering"}
+  },
+  {
+    "name": "Numbers Only Content",
+    "content": "1234567890 9876543210 1111111111 2222222222 3333333333 4444444444 5555555555",
+    "metadata": {"author": "Data Team", "version": "1.0"}
+  },
+  {
+    "name": "Tenant Migration Guide",
+    "content": "To migrate a tenant from the legacy system: 1. Export tenant data using the admin CLI. 2. Transform the data using the migration script. 3. Import into the new platform via the API. 4. Verify rule configurations match. 5. Run validation on sample documents. 6. Switch DNS to point to the new platform.",
+    "metadata": {"author": "Migration Team", "version": "1.0", "department": "Engineering", "estimated_time": "4 hours"}
+  },
+  {
+    "name": "Performance Benchmark Report",
+    "content": "Benchmark: 10,000 documents validated in 3.2 seconds. Average latency: 0.32ms per document. P99 latency: 1.1ms. Memory usage: 45MB peak. CPU utilization: 23% average. Bottleneck identified in JSON metadata parsing for documents with deeply nested structures.",
+    "metadata": {"author": "Performance Team", "version": "1.0", "department": "Engineering", "environment": "staging"}
+  },
+  {
+    "name": "All Prohibited Words",
+    "content": "spam spam spam test test test confidential confidential",
+    "metadata": {"author": "Rule Tester", "version": "1.0", "purpose": "negative-test"}
+  },
+  {
+    "name": "Accessibility Audit",
+    "content": "WCAG 2.1 AA compliance check completed. Issues found: missing alt text on 3 images, insufficient color contrast on sidebar links, form labels not associated with inputs on the rule configuration page. Priority: fix before next release.",
+    "metadata": {"author": "UX Team", "version": "1.0", "department": "Design", "standard": "WCAG 2.1 AA"}
+  },
+  {
+    "name": "Database Schema Changelog",
+    "content": "v1.0: Initial schema with tenants and validation_rules tables. v1.1: Added documents table with metadata JSON column. v1.2: Added validation_results table. v1.3: Added indexes on tenant_id foreign keys. v1.4: Added title column to documents table with default empty string.",
+    "metadata": {"author": "DBA", "version": "1.4", "department": "Engineering"}
+  },
+  {
+    "name": "Exactly 500 Characters",
+    "content": "This document is crafted to be exactly five hundred characters long for boundary testing purposes. It contains enough words to pass most minimum word count rules while staying at a specific character count. The content itself is meaningless filler text designed to reach the target length precisely. We add more words here to pad it out. Almost there now. Just a few more characters needed to hit the mark. This should be close enough to test the boundary of a max document size rule set to five hundred.",
+    "metadata": {"author": "Boundary Tester", "version": "1.0", "purpose": "boundary-test"}
+  },
+  {
+    "name": "Multi-Language Support Spec",
+    "content": "The platform must support documents in English, Polish, German, French, and Spanish. Character encoding must be UTF-8 throughout. Word count rules should handle hyphenated words and contractions correctly. Prohibited word matching must be case-insensitive and diacritic-aware.",
+    "metadata": {"author": "Product Manager", "version": "1.0", "department": "Product", "priority": "medium"}
+  },
+  {
+    "name": "Empty Name Edge Case",
+    "content": "This document tests what happens when the name field is minimal but content exists with proper metadata.",
+    "metadata": {"author": "QA", "version": "1.0", "department": "QA"}
+  },
+  {
+    "name": "Duplicate Metadata Keys Test",
+    "content": "Testing document with many metadata fields to verify the system handles large metadata objects correctly without performance degradation.",
+    "metadata": {"author": "Load Tester", "version": "1.0", "department": "QA", "field1": "value1", "field2": "value2", "field3": "value3", "field4": "value4", "field5": "value5", "field6": "value6", "field7": "value7", "field8": "value8", "field9": "value9", "field10": "value10"}
+  },
+  {
+    "name": "Regulatory Filing - FDA 510k",
+    "content": "This premarket notification is submitted in accordance with Section 510(k) of the Federal Food, Drug, and Cosmetic Act. The device is substantially equivalent to the predicate device. Clinical data from 200 patients demonstrates safety and efficacy. Manufacturing follows ISO 13485 quality management system requirements.",
+    "metadata": {"author": "Regulatory Affairs", "version": "1.0", "department": "Regulatory", "submission_type": "510k", "predicate_device": "K123456"}
+  },
+  {
+    "name": "Nested JSON Metadata Test",
+    "content": "Document designed to test how the system handles complex metadata structures with nested objects and arrays.",
+    "metadata": {"author": "Dev Team", "version": "1.0", "tags": ["test", "metadata", "nested"], "config": {"retry": 3, "timeout": 30}, "reviewers": ["Alice", "Bob"]}
+  },
+  {
+    "name": "Disaster Recovery Plan",
+    "content": "RPO: 1 hour. RTO: 4 hours. Backup strategy: hourly incremental, daily full. Failover site: EU-West-2. Communication plan: PagerDuty escalation, Slack channel #incident-response, email to stakeholders within 30 minutes. Annual DR drill scheduled for Q3.",
+    "metadata": {"author": "Infrastructure Team", "version": "5.0", "department": "Operations", "last_drill": "2025-09-15", "next_drill": "2026-09-15"}
+  },
+  {
+    "name": "Code Review Checklist",
+    "content": "Check: strict types declared. Check: no SQL injection vectors. Check: proper error handling. Check: unit tests included. Check: no hardcoded credentials. Check: follows PSR-4 autoloading. Check: readonly where appropriate. Check: interfaces used for extensibility.",
+    "metadata": {"author": "Tech Lead", "version": "2.0", "department": "Engineering"}
+  }
+]

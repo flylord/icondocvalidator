@@ -1,0 +1,5 @@
+mysql/
+storage/
+bash_history
+logs/*.log
+.env

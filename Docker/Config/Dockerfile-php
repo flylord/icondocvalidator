@@ -1,0 +1,32 @@
+FROM php:8.1-apache
+
+RUN apt-get update -y && apt-get install -y \
+    mc vim bash less wget openssh-client git curl \
+    libzip-dev zip libicu-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install PHP extensions
+RUN docker-php-ext-install pdo pdo_mysql zip intl
+
+# Enable Apache mod_rewrite
+RUN a2enmod rewrite
+
+# Allow .htaccess overrides
+RUN sed -ri -e 's/AllowOverride None/AllowOverride All/g' /etc/apache2/apache2.conf
+
+# Copy PHP configuration
+COPY Config/php.ini /usr/local/etc/php/conf.d/custom-php.ini
+
+SHELL ["/bin/bash", "-c"]
+
+# Install Composer
+COPY --from=composer:latest /usr/bin/composer /usr/local/bin/composer
+
+ARG UID
+ARG GID
+ARG USER
+
+RUN groupadd -g ${GID} ${USER} || true
+RUN useradd -m -u ${UID} -g ${GID} -o -s /bin/bash ${USER} || true
+
+USER ${USER}
